@@ -1,0 +1,101 @@
+a:hover {
+  cursor: pointer;
+}
+
+
+/* CSS para o prjeto 8 */
+/* Ao colocar o mouse sobre algo na barra de paginação */
+.page-link {
+  --bs-pagination-hover-color: rgb(21, 115, 71);
+}
+
+/* Cor do 1, 2 e 3 iluminado */
+.pagination {
+  --bs-pagination-active-bg: rgb(21, 115, 71);
+  --bs-pagination-active-border-color: rgb(5, 183, 52);
+}
+
+/* Cor de tudo qdo não iluminado */
+a.page-link {
+  color: rgb(13, 180, 30);
+}
+button.btn-azul {
+  background-color: rgb(39, 62, 189);
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  border-radius: 5%;
+  padding: 2%;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-width: 0;
+}
+button.btn-vermelho {
+  background-color: rgb(175, 26, 26);
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  border-radius: 5%;
+  padding: 2%;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-width: 0;
+}
+/* CSS para o prjeto 9 */
+/* Para alterar a cor da borda das caixas de texto do bootstrap */
+.form-control:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: 1px solid rgb(163, 160, 160) !important;
+}
+.navbar-dark .nav-link.link-destacado {
+  /* Usando a cor 'warning' (amarelo) do Bootstrap para destacar */
+  color: #ffc107 !important; 
+  font-weight: 500;
+}
+/* Adicione ou garanta que estas regras existam */
+
+/* Remove arredondamentos e reforça bordas */
+.form-control, 
+.list-group-item, 
+.card,
+.btn {
+    border-radius: 0 !important;
+}
+
+.border-dark {
+    border-color: black !important;
+    border-width: 2px !important;
+}
+
+/* Estilo para o item ativo na lista lateral (Fundo cinza igual ao desenho) */
+.list-group-item.bg-secondary {
+    background-color: #aaa !important; /* Cinza médio */
+    border-color: black !important;
+    color: black !important;
+}
+
+
+/* Opcional: Fazer ele brilhar um pouco mais ao passar o mouse */
+.navbar-dark .nav-link.link-destacado:hover {
+  color: #ffe082 !important;
+}
+/* Estilo para deixar as bordas e fontes mais parecidas com o wireframe */
+.card {
+    border: 2px solid black !important;
+    border-radius: 0 !important; /* Remove bordas arredondadas se quiser igual imagem */
+}
+
+.form-control, .form-select, .btn {
+    border: 2px solid black !important;
+    border-radius: 0 !important;
+    color: black;
+}
+
+.table-bordered > :not(caption) > * > * {
+    border-width: 2px !important;
+    border-color: black !important;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
